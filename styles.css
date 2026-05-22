@@ -47,9 +47,10 @@ code {
     }
 
     nav {
-    min-width: 300px;
+    width: 300px;
     max-height:  650px;
     overflow-y: auto;
+    position: fixed;
     }
 
     nav header {
@@ -67,6 +68,7 @@ code {
 
     main {
         border-left: 4px #919296 solid;
+        margin-left: 300px;
     }
 
 }
